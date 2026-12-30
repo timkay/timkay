@@ -19,6 +19,7 @@ Now building **[Nicotine](https://github.com/timkay/nicotine)**, a lightweight c
 ### Selected open-source work
 
 - [Nicotine](https://github.com/timkay/nicotine) — an AI-first JavaScript runtime and framework for cross-platform applications
+- [Authenticator Keyboard](https://github.com/timkay/authenticator-keyboard) — generates one-time passwords and types them on a paired computer over Bluetooth
 - [aws](https://github.com/timkay/aws) — early command-line access to Amazon EC2, S3, SQS, ELB, and SDB
 - [solo](https://github.com/timkay/solo) — prevent a program from running more than one copy at a time
 - Other utilities and experiments
