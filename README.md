@@ -20,7 +20,7 @@ Now building **[Nicotine](https://github.com/timkay/nicotine)**, a lightweight c
 
 - [Nicotine](https://github.com/timkay/nicotine) — an AI-first JavaScript runtime and framework for cross-platform applications
 - [Relay](https://github.com/timkay/relay) — a cross-platform remote desktop client supporting RDP, VNC, and Apple High Performance screen sharing
-- [Authenticator Keyboard](https://github.com/timkay/authenticator-keyboard) — clone of Google Authenticator with improvments and Bluetook keyboard
+- [Authenticator Keyboard](https://github.com/timkay/authenticator-keyboard) — clone of Google Authenticator with improvements and Bluetooth keyboard
 - [aws](https://github.com/timkay/aws) — early command-line access to Amazon EC2, S3, SQS, ELB, and SDB
 - [solo](https://github.com/timkay/solo) — prevent a program from running more than one copy at a time (by cron, for example)
 
